@@ -179,7 +179,8 @@ map("n", "[t", function()
 end, "Previous Todo Comment in current buffer")
 
 map("n", "<c-p>", "<cmd>Telescope find_files<cr>", "检索文件")
-map("n", "<c-b>", "<cmd>Telescope buffers<cr>", "检索buffers")
+-- map("n", "<c-b>", "<cmd>Telescope buffers<cr>", "检索buffers") <c-b>被tuios用作前缀了
+map("n", "<leader>bb", "<cmd>Telescope buffers<cr>", "检索buffers")
 -- map("n", "<leader><space>", "<cmd>Telescope live_grep<cr>", "模糊的全局搜索")
 map("n", "<leader><space>", function()
 	require("telescope.builtin").live_grep({ additional_args = { "-i" } })
