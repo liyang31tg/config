@@ -49,7 +49,8 @@ return {
 			-- insert_at_start = true,
 			-- …etc.
 		},
-		version = "^1.0.0", -- optional: only update when a new 1.x version is released
+		-- Pin the Neovim 0.13 compatibility fix until it is released.
+		commit = "a4bef5b4fc1f064f2f673172252028eae18191c9",
 	},
 	{ --ui美化,特别是rename
 		"stevearc/dressing.nvim",
