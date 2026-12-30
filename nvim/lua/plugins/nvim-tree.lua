@@ -126,10 +126,8 @@ local opt = {
 	on_attach = my_on_attach, --可以自动以这个方法 NvimTreeGenerateOnAttach可以查看这个方法的快捷键银蛇
 	-- 完全禁止内置netrw
 	disable_netrw = true,
-	-- 不显示 git 状态图标
 	git = {
 		enable = true,
-		ignore = false,
 	},
 	--project plugin 需要这样设置
 	update_focused_file = {
@@ -137,8 +135,9 @@ local opt = {
 		update_cwd = true,
 	},
 	filters = {
-		-- 隐藏 .文件
+		-- 保持初始状态一致，按 . 时同步切换
 		dotfiles = true,
+		git_ignored = true,
 		-- 隐藏 node_modules 文件夹
 		-- custom = { "node_modules", "*.meta", "*_test.go" },
 		custom = { "node_modules", ".*\\.meta$", ".*_test\\.go$" },
